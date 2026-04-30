@@ -1,0 +1,19 @@
+# Data
+data/
+saved_models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# UV
+.venv/
+
+# OS
+.DS_Store
+*.swp

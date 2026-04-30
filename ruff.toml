@@ -1,0 +1,9 @@
+line-length = 88
+target-version = "py310"
+
+[lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+ignore = []
+
+[lint.isort]
+known-first-party = ["cnn_vs_vit"]
